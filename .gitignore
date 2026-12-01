@@ -1,4 +1,8 @@
 **/*.txt
+*.txt
+
+
+
 **/.terraform/*
 
 *.tfstate
